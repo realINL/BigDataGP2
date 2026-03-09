@@ -1,0 +1,17 @@
+# Data and runtime
+postgres-data/
+minio-data/
+minio-config/
+*.log
+nyc_taxi_*_stats_*.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.Python
+
+# IDE
+.idea/
+.cursor/

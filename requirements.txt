@@ -1,0 +1,2 @@
+# Для ноутбука iceberg_nyc_taxi.ipynb (загрузка MinIO → Iceberg)
+pyspark>=3.5.0
